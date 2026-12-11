@@ -9,3 +9,4 @@ Who references each tracked file (the skill's association record). Read before e
 | `references/usage.md` § Notes | `SKILL.md` Route row 3 |
 | `examples/case-index.md` | `SKILL.md` Route row 4 |
 | `local.example.md` | `SKILL.md` First use |
+| `references/cross-reference.md` | `SKILL.md` Always-on |

@@ -23,7 +23,7 @@ After installing, copy `local.example.md` to `local.md` and fill in the folder t
 
 - Explains each part of the page: the five timeline tracks on top, the video and sound audition panel on the left, the horizontal shot cards on the right.
 - Tells the user how to jump, how to audition a sound and how to make the cards follow playback.
-- Collects the user's opinion per shot: reads the notes the user pastes with "copy all notes".
+- Collects the user's opinion per shot: reads the page's notes boxes or the notes the user pastes with "copy all notes".
 - Explains how to keep several edits in the workbench and switch between them.
 - States plainly what the page cannot do yet.
 
